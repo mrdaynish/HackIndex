@@ -1106,6 +1106,15 @@
     "pushed": "2026-11-16",
     "stars": 0
   },
+  "1459450569": {
+    "category": "Tools",
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "license": "Apache-2.0",
+    "name": "roundbird-security/opsbom",
+    "pushed": "2026-12-22",
+    "stars": 0
+  },
   "1460494394": {
     "category": "Scripts and automation",
     "first": "2026-12-22",
@@ -1908,6 +1917,15 @@
     "stars": 0
   },
   "1506971382": {
+    "category": "Tools",
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "license": "GPL-3.0",
+    "name": "openctemio/openctem",
+    "pushed": "2026-12-22",
+    "stars": 0
+  },
+  "1507014462": {
     "category": "Tools",
     "first": "2026-12-22",
     "last": "2026-12-22",
