@@ -1,0 +1,24 @@
+name: Suggest a resource
+description: Recommend a resource for maintainer review.
+title: "[Resource] "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options: [Tool, Script, Automation, Bookmarklet, Browser add-on, Burp Suite, Caido, ZAP, Guide, Standard, Lab, Dataset]
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose, audience and first step
+      description: Include the license and any permissions or privacy considerations. Do not attach software or client data.
+    validations:
+      required: true

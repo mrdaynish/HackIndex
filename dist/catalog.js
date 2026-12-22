@@ -169,5 +169,122 @@ const catalog=[
   "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf",
   "Teach a team how to recognize suspicious messages and report them.",
   "Use the PDF to draft a short reporting checklist for staff."
+ ],
+ [
+  "Dradis Community Edition",
+  "Reporting",
+  "Tool",
+  "Intermediate",
+  "dradis/dradis-ce",
+  "Collaborate on evidence and assessment reports with a shared project workspace.",
+  "Try organizing sample findings by owner before inviting teammates."
+ ],
+ [
+  "CycloneDX CLI",
+  "Vulnerability mgmt",
+  "Tool",
+  "Intermediate",
+  "CycloneDX/cyclonedx-cli",
+  "Convert and validate software bills of materials for dependency review.",
+  "Compare the formats supported by your inventory and reporting tools."
+ ],
+ [
+  "Secure Headers",
+  "Web security",
+  "Tool",
+  "Intermediate",
+  "github/secure_headers",
+  "Configure browser security headers in Ruby web applications.",
+  "Read the version-specific upgrade guidance before changing a project."
+ ],
+ [
+  "SARIF Pretty",
+  "Reporting",
+  "Script",
+  "Beginner",
+  "VirtualSpaceGit/sarif-pretty",
+  "Turn saved SARIF 2.1.0 results into Markdown, JSON or terminal reports using Python.",
+  "Start with a sample SARIF file and review the report for sensitive paths."
+ ],
+ [
+  "OpenSSF Scorecard Action",
+  "Vulnerability mgmt",
+  "Automation",
+  "Intermediate",
+  "ossf/scorecard-action",
+  "Track supply chain hygiene checks for a GitHub project.",
+  "Review the required permissions and pin a reviewed version before use."
+ ],
+ [
+  "OAA Bookmarklets",
+  "Web review",
+  "Bookmarklet",
+  "Beginner",
+  "oaa-tools/bookmarklets",
+  "Highlight headings, images and landmarks during an accessibility review.",
+  "Inspect the source before trying a heading highlight on a local sample page."
+ ],
+ [
+  "Tollwerk Accessibility Bookmarklets",
+  "Web review",
+  "Bookmarklet",
+  "Beginner",
+  "tollwerk/a11y-bookmarklets",
+  "Check how a web page communicates its structure to readers.",
+  "Choose a visual aid and review its code before use on sample content."
+ ],
+ [
+  "Privacy Badger",
+  "Browser privacy",
+  "Browser add-on",
+  "Beginner",
+  "EFForg/privacybadger",
+  "Limit third-party tracking during browsing.",
+  "Read the extension permissions and review its site controls."
+ ],
+ [
+  "Firefox Multi-Account Containers",
+  "Browser privacy",
+  "Browser add-on",
+  "Beginner",
+  "mozilla/multi-account-containers",
+  "Keep browser sessions separate with Firefox container tabs.",
+  "Create distinct containers for personal browsing and a training account."
+ ],
+ [
+  "Facebook Container",
+  "Browser privacy",
+  "Browser add-on",
+  "Beginner",
+  "mozilla/contain-facebook",
+  "Separate Facebook browsing from other Firefox activity. This project is in maintenance mode.",
+  "Review compatibility with Multi-Account Containers before installing."
+ ],
+ [
+  "Burp Suite \u00b7 Notes",
+  "Reporting",
+  "Burp Suite",
+  "Intermediate",
+  "PortSwigger/notes",
+  "Organize notes and supporting files in a dedicated Burp Suite tab.",
+  "Check compatibility with your Burp version and use fictional evidence first."
+ ],
+ [
+  "Caido \u00b7 Notes++",
+  "Reporting",
+  "Caido",
+  "Intermediate",
+  "caido-community/NotesPlusPlus",
+  "Maintain Markdown notes inside a Caido workspace.",
+  "Draft an observation, impact and remediation note for a practice report."
+ ],
+ [
+  "ZAP \u00b7 Report Generation",
+  "Reporting",
+  "ZAP",
+  "Intermediate",
+  "https://github.com/zaproxy/zap-extensions/tree/main/addOns/reports",
+  "Generate assessment reports with ZAP report templates.",
+  "Choose a report template and review which fields will be included before sharing."
  ]
 ];

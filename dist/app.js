@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id),topics=$('topics'),q=$('q'),kind=$('kind'),level=$('level'),saved=$('saved'),panel=$('panel'),detail=$('detail')
 const icons={Guide:'M12 6Q7 2 2 5V19Q7 16 12 20Q17 16 22 19V5Q17 2 12 6V20',Tool:'M5 3H16L20 7V21H5ZM9 10H16M9 14H16M9 18H13',Lab:'M8 3H16M10 3V10L4 19Q3 21 6 21H18Q21 21 20 19L14 10V3M8 14H16',Dataset:'M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12',Standard:'M12 2L21 6V11Q21 17 12 22Q3 17 3 11V6ZM8 11L11 14L16 9',bookmark:'M6 3H18V21L12 16L6 21Z'}
-const icon=(key,fill=false)=>'<svg viewBox="0 0 24 24" width=21 height=21 stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" fill="'+(fill?'currentColor':'none')+'"><path d="'+icons[key]+'"/></svg>'
+const icon=(key,fill=false)=>'<svg viewBox="0 0 24 24" width=21 height=21 stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" fill="'+(fill?'currentColor':'none')+'"><path d="'+(icons[key]||icons.Tool)+'"/></svg>'
 const colors={Guide:'#78b7ff',Tool:'#ff965f',Lab:'#5fdbb7',Dataset:'#cca1ff',Standard:'#f6cb77'}
 let topic='',only=false,marks=new Set()
 try{marks=new Set(JSON.parse(localStorage.getItem('hackindex-1')||'[]').filter(id=>catalog.some(r=>r[4]===id)))}catch{}
@@ -16,7 +16,7 @@ $('count').textContent=(only?'Saved':'Library')+' ('+list.length+')'
 $('clear').classList.toggle('hide',!(topic||q.value||kind.value||level.value||only))
 $('cards').innerHTML=list.map(r=>{
 const [name,t,k,l,url,d]=r,i=catalog.indexOf(r),has=marks.has(url)
-return '<article><div class=tools><div class=icon style="color:'+colors[k]+'">'+icon(k)+'</div><span class=type>'+k+'</span><button data-save="'+i+'" class="mark '+(has?'marked':'')+'" aria-pressed="'+has+'" aria-label="Save '+name+'">'+icon('bookmark',has)+'</button></div><h3>'+name+'</h3><p>'+d+'</p><div class="tools bottom">'+l+'<button data-view="'+i+'">Details ↗</button></div></article>'
+return '<article><div class=tools><div class=icon style="color:'+(colors[k]||'#f5b989')+'">'+icon(k)+'</div><span class=type>'+k+'</span><button data-save="'+i+'" class="mark '+(has?'marked':'')+'" aria-pressed="'+has+'" aria-label="Save '+name+'">'+icon('bookmark',has)+'</button></div><h3>'+name+'</h3><p>'+d+'</p><div class="tools bottom">'+l+'<button data-view="'+i+'">Details ↗</button></div></article>'
 }).join('')||'<p>'+(only&&!marks.size?'Use the bookmark on a resource to save it here.':'No matches. Try fewer filters or a shorter search.')+'</p>'
 }
 topics.onclick=e=>{const b=e.target.closest('button');if(b){topic=b.dataset.topic;render()}}
