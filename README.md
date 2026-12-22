@@ -1,6 +1,6 @@
 # HackIndex
 
-**32 selected resources** for assessment reporting, web security education, browser privacy and vulnerability management.
+**38 selected resources** for assessment reporting, web security education, browser privacy and vulnerability management.
 
 [Daily discoveries](DISCOVERIES.md) · [Refresh history](https://github.com/mrdaynish/HackIndex/actions/workflows/discover.yml) · [Suggest a resource](https://github.com/mrdaynish/HackIndex/issues/new?template=resource.yml)
 
@@ -8,8 +8,8 @@ Download the repository and open **dist/index.html** to search, filter and bookm
 
 ## Directory
 
-- [Tools](#tools) (7)
-- [Scripts and automation](#scripts-and-automation) (2)
+- [Tools](#tools) (12)
+- [Scripts and automation](#scripts-and-automation) (3)
 - [Bookmarklets](#bookmarklets) (2)
 - [Browser add-ons](#browser-add-ons) (3)
 - [Burp Suite, Caido and ZAP add-ons](#burp-suite-caido-and-zap-add-ons) (3)
@@ -25,7 +25,12 @@ Download the repository and open **dist/index.html** to search, filter and bookm
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Tool | Manage findings from multiple assessments and coordinate remediation. | Advanced |
 | [Dependency-Track](https://github.com/DependencyTrack/dependency-track) | Tool | Track software components and dependency risks across projects. | Advanced |
 | [Dradis Community Edition](https://github.com/dradis/dradis-ce) | Tool | Collaborate on evidence and assessment reports with a shared project workspace. | Intermediate |
+| [FIRST CVSS v4 Calculator](https://github.com/FIRSTdotorg/cvss-v4-calculator) | Tool | Explain severity in a bug bounty report with a CVSS v4.0 score and vector. | Beginner |
+| [Ghostwriter](https://github.com/GhostManager/Ghostwriter) | Tool | Coordinate assessment records, assets and pentest report writing across a team. | Advanced |
+| [Joplin](https://github.com/laurent22/joplin) | Tool | Keep searchable Markdown notes for bug bounty observations, evidence and retest decisions. | Beginner |
 | [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Tool | Review open-source project maintenance and supply chain practices. | Intermediate |
+| [PwnDoc](https://github.com/pwndoc/pwndoc) | Tool | Turn pentest findings into a customizable Word report using DOCX templates. | Intermediate |
+| [Python CVSS](https://github.com/RedHatProductSecurity/cvss) | Tool | Calculate CVSS v2, v3 and v4 scores in Python for consistent vulnerability reports. | Intermediate |
 | [Secure Headers](https://github.com/github/secure_headers) | Tool | Configure browser security headers in Ruby web applications. | Intermediate |
 | [VAPTForge](https://github.com/mrdaynish/VAPTForge) | Tool | Organize assessment evidence, assign fixes and track retests in a local workspace. | Intermediate |
 
@@ -34,6 +39,7 @@ Download the repository and open **dist/index.html** to search, filter and bookm
 | Resource | Type | Purpose | Level |
 |---|---|---|---|
 | [OpenSSF Scorecard Action](https://github.com/ossf/scorecard-action) | Automation | Track supply chain hygiene checks for a GitHub project. | Intermediate |
+| [Reptor](https://github.com/Syslifters/reptor) | Automation | Automate pentest report exports with a command line client and Python library for SysReptor. | Intermediate |
 | [SARIF Pretty](https://github.com/VirtualSpaceGit/sarif-pretty) | Script | Turn saved SARIF 2.1.0 results into Markdown, JSON or terminal reports using Python. | Beginner |
 
 ## Bookmarklets
